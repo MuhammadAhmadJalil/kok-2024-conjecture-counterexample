@@ -25,10 +25,6 @@ Run `python verify.py` using Python 3 (standard library only). Exhaustive enumer
 
 See [proof.md](proof.md) for the full argument and [references.bib](references.bib) for bibliographic data.
 
-## Status
-
-Counterexample documented on 7 December 2026. No claim of established publication priority is made. This repository is not a peer-reviewed publication.
-
 ## Reference
 
 Johan Kok, “Note: Certain bounds in respect of upper deg-centric graphs,” *Open Journal of Discrete Applied Mathematics*, 7(2), 1–6 (2024), Conjecture 1, Section 5, p. 5. https://doi.org/10.30538/psrp-odam2024.0097
